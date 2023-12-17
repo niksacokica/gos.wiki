@@ -81,6 +81,15 @@ Here are certain hooks, functions, and how-tos.
 <details>
 <summary>gOS</summary>
 
+* [AddApp](https://github.com/niksacokica/gos/wiki/gos.AddApp)
+* [AddCommand](https://github.com/niksacokica/gos/wiki/gos.AddCommand)
+* [AddSetting](https://github.com/niksacokica/gos/wiki/gos.AddSetting)
+* [CreatePopUp](https://github.com/niksacokica/gos/wiki/gos.CreatePopUp)
+* [CreateScreen](https://github.com/niksacokica/gos/wiki/gos.CreateScreen)
+* [ExecuteCommand](https://github.com/niksacokica/gos/wiki/gos.ExecuteCommand)
+* [GetSetting](https://github.com/niksacokica/gos/wiki/gos.GetSetting)
+* [SaveSetting](https://github.com/niksacokica/gos/wiki/gos.SaveSetting)
+* [StartApp](https://github.com/niksacokica/gos/wiki/gos.StartApp)
 </details>
 <details>
 <summary>text_editor</summary>
