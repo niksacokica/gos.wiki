@@ -1,5 +1,8 @@
 Used to open a specific file in the text editor.
 
+# Realm
+Clientside
+
 # Arguments
 `table` app
    <br><sup>Table of an app to be added to the list of available apps.</sup><br>
@@ -8,9 +11,6 @@ Used to open a specific file in the text editor.
    <br><sup>["icon"] => The path to your icon, relative to the materials folder.</sup>
    <br><sup>["creator"] => Name(s) of creator(s).</sup>
    <br><sup>["window"] => A place to write the app logic. Has to be a function that gets the window parameter.</sup>
-
-# Realm
-Clientside
 
 # Example
 ```lua
