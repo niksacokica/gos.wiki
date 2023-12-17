@@ -1,0 +1,1 @@
+Simple text editor, somewhat based on Notepad from Windows.
