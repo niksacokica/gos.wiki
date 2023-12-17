@@ -1,12 +1,12 @@
 [gOS](https://github.com/niksacokica/gos/wiki)
 <details>
-<summary>Included apps</summary>
+<summary>apps</summary>
 
 * [Calculator](https://github.com/niksacokica/gos/wiki/Calculator)
 * [Camera](https://github.com/niksacokica/gos/wiki/Camera)
 * [Command prompt](https://github.com/niksacokica/gos/wiki/Command-prompt)
   <details>
-  <summary>Commands</summary>
+  <summary>commands</summary>
 
   * [cd](https://github.com/niksacokica/gos/wiki/cd)
   * [cls](https://github.com/niksacokica/gos/wiki/cls)
@@ -38,5 +38,71 @@
 * [Internet](https://github.com/niksacokica/gos/wiki/Internet)
 * [Map](https://github.com/niksacokica/gos/wiki/Map)
 * [Settings](https://github.com/niksacokica/gos/wiki/Settings)
+  <details>
+  <summary>settings</summary>
+
+  * [Calculator Dark Mode](https://github.com/niksacokica/gos/wiki/Calculator-Dark-Mode)
+  * [Click once to open apps](https://github.com/niksacokica/gos/wiki/Click-once-to-open-apps)
+  * [Developer mode](https://github.com/niksacokica/gos/wiki/Developer-mode)
+  * [Minimap Draw NPCs](https://github.com/niksacokica/gos/wiki/Minimap-Draw-NPCs)
+  * [Minimap Draw Other Player](https://github.com/niksacokica/gos/wiki/Minimap-Draw-Other-Player)
+  * [Minimap Rotate Left](https://github.com/niksacokica/gos/wiki/Minimap-Rotate-Left)
+  * [Minimap Rotate Right](https://github.com/niksacokica/gos/wiki/Minimap-Rotate-Right)
+  * [Minimap Panning Sensitivity](https://github.com/niksacokica/gos/wiki/Minimap-Panning-Sensitivity)
+  * [Minimap Rotation Sensitivity](https://github.com/niksacokica/gos/wiki/Minimap-Rotation-Sensitivity)
+  * [Minimap Zoom Sensitivity](https://github.com/niksacokica/gos/wiki/Minimap-Zoom-Sensitivity)
+  </details>
 * [Text editor](https://github.com/niksacokica/gos/wiki/Text-editor)
+</details>
+<details>
+<summary>how tos</summary>
+
+</details>
+<details>
+<summary>hooks</summary>
+
+  <details>
+  <summary>Email</summary>
+
+  </details>
+  <details>
+  <summary>Global</summary>
+
+  </details>
+  <details>
+  <summary>Settings</summary>
+
+  </details>
+</details>
+<details>
+<summary>net strings</summary>
+
+  <details>
+  <summary>Email</summary>
+
+  </details>
+  <details>
+  <summary>Global</summary>
+
+  </details>
+  <details>
+  <summary>Settings</summary>
+
+  </details>
+</details>
+<details>
+<summary>functions</summary>
+
+  <details>
+  <summary>command_prompt</summary>
+
+  </details>
+  <details>
+  <summary>gOS</summary>
+
+  </details>
+  <details>
+  <summary>text_editor</summary>
+
+  </details>
 </details>
