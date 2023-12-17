@@ -7,7 +7,7 @@ Clientside
 `table` setting
    <br><sup>The table denoting a setting to be added.</sup><br>
    <br><sup>It has the following structure:</sup>
-   <br><sup>["setting"] => Short ID for the setting.</sup>
+   <br><sup>["setting"] => Short ID for the setting. It is case-insensitive. And since there cannot be 2 settings with the same name, NEW_SETTING == new_setting.</sup>
    <br><sup>["creator"] => Name(s) of creator(s).</sup>
    <br><sup>["title"] => Title of your setting. This is the big text in the Settings app.</sup>
    <br><sup>["description"] => Short description for your setting. This is the small text in the Settings app.</sup>
