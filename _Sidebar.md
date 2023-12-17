@@ -27,5 +27,5 @@
     * [title](https://github.com/niksacokica/gos/wiki/title)
     * [type](https://github.com/niksacokica/gos/wiki/type)
     * [ver](https://github.com/niksacokica/gos/wiki/ver)
-  * [Commands](https://github.com/niksacokica/gos/wiki/Command-prompt#functions)
+  * [Functions](https://github.com/niksacokica/gos/wiki/Command-prompt#functions)
     * asd
