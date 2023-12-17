@@ -1,0 +1,1 @@
+Small browser-type application. Allows you to browse the internet without needing to exit Garry's Mod.
