@@ -5,7 +5,7 @@ Clientside
 
 # Arguments
 `string` filePath
-   <sup>Path to the file which will be open.</sup>
+   <br><sup>Path to the file which will be open.</sup>
 
 # Example
 ```lua
