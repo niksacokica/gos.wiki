@@ -1,1 +1,1 @@
-Welcome to the gOS wiki!
+This wiki is both for users and developers.
