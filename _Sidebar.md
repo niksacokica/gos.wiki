@@ -57,6 +57,7 @@
 <details>
 <summary>how tos</summary>
 
+* [How to create an app](https://github.com/niksacokica/gos/wiki/How-to-create-an-app)
 </details>
 <details>
 <summary>hooks</summary>
