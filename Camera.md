@@ -1,4 +1,3 @@
-# Camera
 Just like a camera on your phone. Sadly, can't take video.
 
 # Notes
