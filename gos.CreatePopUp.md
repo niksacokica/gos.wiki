@@ -13,6 +13,10 @@ Clientside
 `String` icon (default = "gos/app_icons/default_popup.png")
    <br><sup>The path, relative to materials, for the pop-up icon.</sup>
 
+# Returns
+`DFrame` window
+   <br><sup>Main pop-up window.</sup>
+
 # Example
 ```lua
 gos:CreatePopUp( window, "File explorer warning" )
