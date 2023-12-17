@@ -1,4 +1,4 @@
-Used to open a specific file in the text editor.
+Used to register a specific App.
 
 # Realm
 Clientside
