@@ -22,6 +22,7 @@ The basic structure for our file looks like this (we will explain what it all me
 ![](https://github.com/niksacokica/gos/assets/65570607/bb757f4a-d4de-4955-b372-4159ae5bfea3)
 
 ### App structure
+More about it [here.](https://github.com/niksacokica/gos/wiki/gos.AddApp)
 
 ```lua
 gos:AddApp({
@@ -33,11 +34,6 @@ gos:AddApp({
 	end
 })
 ```
-
-<br>["name"] => The name of your app. This field is case-insensitive. And since there cannot be 2 apps with the same name, this means that INTERNET == internet.
-<br>["icon"] => The path to your icon, relative to the materials folder.
-<br>["creator"] => Name(s) of creator(s).
-<br>["window"] => A place where we will write our apps logic. Has to be a function that gets the window parameter. More about it [here]()
 
 # Coding
 Now we are ready to start creating the logic of our app. But before we do any coding, make sure you turn on the developer mode in the settings. This will allow you to make edits to your app without any errors.
