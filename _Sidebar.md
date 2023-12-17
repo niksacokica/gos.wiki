@@ -2,7 +2,9 @@
 * [Calculator](https://github.com/niksacokica/gos/wiki/Calculator)
 * [Camera](https://github.com/niksacokica/gos/wiki/Camera)
 * [Command prompt](https://github.com/niksacokica/gos/wiki/Command-prompt)
-  * [Commands](https://github.com/niksacokica/gos/wiki/Command-prompt#included-commands)
+  <details>
+    <summary>Commands</summary>
+
     * [cd](https://github.com/niksacokica/gos/wiki/cd)
     * [cls](https://github.com/niksacokica/gos/wiki/cls)
     * [cmd](https://github.com/niksacokica/gos/wiki/cmd)
@@ -27,5 +29,9 @@
     * [title](https://github.com/niksacokica/gos/wiki/title)
     * [type](https://github.com/niksacokica/gos/wiki/type)
     * [ver](https://github.com/niksacokica/gos/wiki/ver)
-  * [Functions](https://github.com/niksacokica/gos/wiki/Command-prompt#functions)
+  </details>
+  <details>
+  <summary>Functions</summary>
+
     * asd
+  </details>
