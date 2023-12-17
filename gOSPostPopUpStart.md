@@ -1,5 +1,8 @@
 Called before a pop-up window is created.
 
+# Realm
+Clientside
+
 # Arguments
 `DFrame` parent
 <br><sup>DFrame of the main pop-up window.</sup>
