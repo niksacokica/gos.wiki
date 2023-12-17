@@ -39,5 +39,4 @@
 * [Map](https://github.com/niksacokica/gos/wiki/Map)
 * [Settings](https://github.com/niksacokica/gos/wiki/Settings)
 * [Text editor](https://github.com/niksacokica/gos/wiki/Text-editor)
-
-<details>
+</details>
