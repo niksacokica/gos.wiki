@@ -96,3 +96,7 @@ Here are certain hooks, functions, and how-tos.
 
 * [OpenFile](https://github.com/niksacokica/gos/wiki/text_editor.OpenFile)
 </details>
+
+## Structures
+
+## Public vars
