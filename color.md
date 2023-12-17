@@ -20,5 +20,5 @@ can be any of the following values:
     7 = White       F = Bright White
 
 If no argument is given, this command restores the color to what it was when command prompt started.
-Doesn't do anything if foreground and background color are the same value
+Doesn't do anything if foreground and background color are the same value.
 </pre>
