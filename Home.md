@@ -18,7 +18,7 @@ Here are certain hooks, functions, and how-tos.
 * [How to create an app](https://github.com/niksacokica/gos/wiki/How-to-create-an-app)
 * [How to create a command]()
 * [How to create a setting]()
-* [How to add a new weapon/entity to launch gOS]()
+* [How to launch gOS from a weapon/entity]()
 
 ## Hooks
 <details>
@@ -85,4 +85,5 @@ Here are certain hooks, functions, and how-tos.
 <details>
 <summary>text_editor</summary>
 
+* [OpenFile](https://github.com/niksacokica/gos/wiki/text_editor.OpenFile)
 </details>
