@@ -126,9 +126,11 @@
   <details>
   <summary>gOS</summary>
 
+  * [AddApp](https://github.com/niksacokica/gos/wiki/gos.AddApp)
   </details>
   <details>
   <summary>text_editor</summary>
 
+  * [OpenFile](https://github.com/niksacokica/gos/wiki/text_editor.OpenFile)
   </details>
 </details>
