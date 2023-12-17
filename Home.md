@@ -15,7 +15,7 @@ This wiki is both for users and developers.
 Here are certain hooks, functions, and how-tos.
 
 ## How-tos:
-* [How to create an app]()
+* [How to create an app](https://github.com/niksacokica/gos/wiki/How-to-create-an-app)
 * [How to create a command]()
 * [How to create a setting]()
 * [How to add a new weapon/entity to launch gOS]()
@@ -54,7 +54,7 @@ Here are certain hooks, functions, and how-tos.
 * [gOSSettingsNewValue](https://github.com/niksacokica/gos/wiki/gOSSettingsNewValue)
 </details>
 
-## Net string
+## Net strings
 <details>
 <summary>Email</summary>
 
