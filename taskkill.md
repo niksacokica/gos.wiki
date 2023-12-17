@@ -1,6 +1,7 @@
 Stop a running app.
 
 # Help
+<pre>
 TASKKILL [/FI filter | /ID appid]
 
 Description:<br>
@@ -12,3 +13,4 @@ Parameter List:<br>
     /ID   appid            Specifies the ID of the app to be terminated.<br>
                            Use TaskList to get the ID.<br>
                            NOTE: After each taskkill, IDs of apps change.
+</pre>
