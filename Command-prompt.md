@@ -2,5 +2,29 @@ Made to mimic the Windows command prompt. Though it doesn't fully behave like it
 <br>All included commands are from Windows.
 
 # Included commands
+* [cd](https://github.com/niksacokica/gos/wiki/cd)
+* [cls](https://github.com/niksacokica/gos/wiki/cls)
+* [cmd](https://github.com/niksacokica/gos/wiki/cmd)
+* [color](https://github.com/niksacokica/gos/wiki/color)
+* [date](https://github.com/niksacokica/gos/wiki/date)
+* [del](https://github.com/niksacokica/gos/wiki/del)
+* [dir](https://github.com/niksacokica/gos/wiki/dir)
+* [echo](https://github.com/niksacokica/gos/wiki/echo)
+* [exit](https://github.com/niksacokica/gos/wiki/exit)
+* [find](https://github.com/niksacokica/gos/wiki/find)
+* [help](https://github.com/niksacokica/gos/wiki/help)
+* [hostname](https://github.com/niksacokica/gos/wiki/hostname)
+* [mkdir](https://github.com/niksacokica/gos/wiki/mkdir)
+* [prompt](https://github.com/niksacokica/gos/wiki/prompt)
+* [rename](https://github.com/niksacokica/gos/wiki/rename)
+* [shutdown](https://github.com/niksacokica/gos/wiki/shutdown)
+* [start](https://github.com/niksacokica/gos/wiki/start)
+* [taskkill](https://github.com/niksacokica/gos/wiki/taskkill)
+* [tasklist](https://github.com/niksacokica/gos/wiki/tasklist)
+* [time](https://github.com/niksacokica/gos/wiki/time)
+* [timeout](https://github.com/niksacokica/gos/wiki/timeout)
+* [title](https://github.com/niksacokica/gos/wiki/title)
+* [type](https://github.com/niksacokica/gos/wiki/type)
+* [ver](https://github.com/niksacokica/gos/wiki/ver)
 
 # Functions
