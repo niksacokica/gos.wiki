@@ -1,1 +1,1 @@
-Called before the task bar is created.
+Called before the taskbar is created. Return to prevent the taskbars creation.
