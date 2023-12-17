@@ -1,11 +1,11 @@
 Used to open a specific file in the text editor.
 
+# Realm
+Clientside
+
 # Arguments
 `string` filePath
    <sup>Path to the file which will be open.</sup>
-
-# Realm
-Clientside
 
 # Example
 ```lua
