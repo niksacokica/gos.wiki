@@ -1,11 +1,13 @@
 Displays all currently running apps.
 
 # Help
+<pre>
 TASKLIST [/FI filter]
 
-Description:<br>
+Description:
     This tool displays a list of currently running apps.
 
-Parameter List:<br>
-   /FI    filter           Displays a set of apps whose name matches<br>
+Parameter List:
+   /FI    filter           Displays a set of apps whose name matches
                            the name specified by the filter.
+</pre>
