@@ -35,3 +35,9 @@
 
     * asd
   </details>
+* [Email](https://github.com/niksacokica/gos/wiki/Email)
+* [File explorer](https://github.com/niksacokica/gos/wiki/File-explorer)
+* [Internet](https://github.com/niksacokica/gos/wiki/Internet)
+* [Map](https://github.com/niksacokica/gos/wiki/Map)
+* [Settings](https://github.com/niksacokica/gos/wiki/Settings)
+* [Text editor](https://github.com/niksacokica/gos/wiki/Text-editor)
