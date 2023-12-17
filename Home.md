@@ -22,16 +22,36 @@ Here are certain hooks, functions, and how-tos.
 
 ## Hooks
 <details>
+<summary>Command Prompt</summary>
+
+* [gOSShutdownRestart](https://github.com/niksacokica/gos/wiki/gOSShutdownRestart)
+</details>
+<details>
 <summary>Email</summary>
 
+* [gOSEmailNewEmail](https://github.com/niksacokica/gos/wiki/gOSEmailNewEmail)
 </details>
 <details>
 <summary>Global</summary>
 
+* [gOSAddApp](https://github.com/niksacokica/gos/wiki/gOSAddApp)
+* [gOSAppClosed](https://github.com/niksacokica/gos/wiki/gOSAppClosed)
+* [gOSPopUpClosed](https://github.com/niksacokica/gos/wiki/gOSPopUpClosed)
+* [gOSPostAppPopulate](https://github.com/niksacokica/gos/wiki/gOSPostAppPopulate)
+* [gOSPostAppStart](https://github.com/niksacokica/gos/wiki/gOSPostAppStart)
+* [gOSPostPopUpStart](https://github.com/niksacokica/gos/wiki/gOSPostPopUpStart)
+* [gOSPostScreenCreate](https://github.com/niksacokica/gos/wiki/gOSPostScreenCreate)
+* [gOSPostTaskBar](https://github.com/niksacokica/gos/wiki/gOSPostTaskBar)
+* [gOSPreAppPopulate](https://github.com/niksacokica/gos/wiki/gOSPreAppPopulate)
+* [gOSPreAppStart](https://github.com/niksacokica/gos/wiki/gOSPreAppStart)
+* [gOSPrePopUpStart](https://github.com/niksacokica/gos/wiki/gOSPrePopUpStart)
+* [gOSPreScreenCreate](https://github.com/niksacokica/gos/wiki/gOSPreScreenCreate)
+* [gOSPreTaskBar](https://github.com/niksacokica/gos/wiki/gOSPreTaskBar)
 </details>
 <details>
 <summary>Settings</summary>
 
+* [gOSSettingsNewValue](https://github.com/niksacokica/gos/wiki/gOSSettingsNewValue)
 </details>
 
 ## Net string
