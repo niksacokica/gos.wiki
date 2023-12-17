@@ -1,5 +1,8 @@
 Used to open the gOS on a client from the server. Mostly used from entities.
 
+# Realms
+It is sent from the server to the client.
+
 # Parameters
 None
 
