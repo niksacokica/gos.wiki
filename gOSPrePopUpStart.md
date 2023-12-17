@@ -1,4 +1,4 @@
-Called before a pop-up window is created.
+Called before a pop-up window is created. Return to prevent the pop-up from starting.
 
 # Arguments
 `Panel` parent
