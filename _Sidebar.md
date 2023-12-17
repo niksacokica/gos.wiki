@@ -33,11 +33,6 @@
   * [type](https://github.com/niksacokica/gos/wiki/type)
   * [ver](https://github.com/niksacokica/gos/wiki/ver)
   </details>
-  <details>
-  <summary>Functions</summary>
-
-    * asd
-  </details>
 * [Email](https://github.com/niksacokica/gos/wiki/Email)
 * [File explorer](https://github.com/niksacokica/gos/wiki/File-explorer)
 * [Internet](https://github.com/niksacokica/gos/wiki/Internet)
