@@ -1,0 +1,1 @@
+Called before the task bar is created.
