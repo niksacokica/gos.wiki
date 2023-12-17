@@ -101,14 +101,19 @@
   <details>
   <summary>Email</summary>
 
+  * [gos_email_get](https://github.com/niksacokica/gos/wiki/gos_email_get)
+  * [gos_email_send](https://github.com/niksacokica/gos/wiki/gos_email_send)
   </details>
   <details>
   <summary>Global</summary>
 
+  * [gos_open](https://github.com/niksacokica/gos/wiki/gos_open)
   </details>
   <details>
   <summary>Settings</summary>
 
+  * [gos_get_dev](https://github.com/niksacokica/gos/wiki/gos_get_dev)
+  * [gos_set_dev](https://github.com/niksacokica/gos/wiki/gos_set_dev)
   </details>
 </details>
 <details>
