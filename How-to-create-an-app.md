@@ -40,7 +40,7 @@ gos:AddApp({
 <br>["window"] => A place where we will write our apps logic. Has to be a function that gets the window parameter. More about it [here]()
 
 # Coding
-Now we are ready to start creating the logic of our app. But before we do any coding, make sure you turn on the dev mode in the settings. This will allow you to make edits to your app without any errors.
+Now we are ready to start creating the logic of our app. But before we do any coding, make sure you turn on the developer mode in the settings. This will allow you to make edits to your app without any errors.
 
 ![](https://github.com/niksacokica/gos/assets/65570607/44e298fb-3478-4f05-b391-f64db6cd2c31)
 
