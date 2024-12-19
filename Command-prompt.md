@@ -18,7 +18,7 @@ Made to mimic the Windows command prompt. Though it doesn't fully behave like it
 * [prompt](https://github.com/niksacokica/gos/wiki/prompt)
 * [rename](https://github.com/niksacokica/gos/wiki/rename)
 * [shutdown](https://github.com/niksacokica/gos/wiki/shutdown)
-* [start](https://github.com/niksacokica/gos/wiki/start)tps://github.com/niksacokica/gos/wiki/start)
+* [start](https://github.com/niksacokica/gos/wiki/start)
 * [taskkill](https://github.com/niksacokica/gos/wiki/taskkill)
 * [tasklist](https://github.com/niksacokica/gos/wiki/tasklist)
 * [time](https://github.com/niksacokica/gos/wiki/time)
